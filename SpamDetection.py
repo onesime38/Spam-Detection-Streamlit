@@ -4,7 +4,8 @@ from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.naive_bayes import MultinomialNB
 import streamlit as st
 
-data = pd.read_csv(r'C:\Users\Microsoft\Desktop\SPAM\spam.csv')
+#data = pd.read_csv(r'C:\Users\Microsoft\Desktop\SPAM\spam.csv')
+data = pd.read_csv('spam.csv')
 
 
 
